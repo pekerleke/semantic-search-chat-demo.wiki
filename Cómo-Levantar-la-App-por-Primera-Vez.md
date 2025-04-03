@@ -6,8 +6,12 @@
 
 
 ## Pasos
-1. **Setear api key** > 
-   Se debe reemplazar `tu-api-key` por una api key valida de openAI en el archivo `.env` dentro de la carpeta `/server`
+1. **Crear .env y setear api key** > 
+   Se debe reemplazar `tu-api-key` por una api key valida de openAI en un archivo `.env` dentro de la carpeta `/server`
+   ```bash
+   OPENAI_API_KEY=tu-api-key
+   WEAVIATE_HOST=http://localhost:8080
+   CLASS_NAME=ChatEntry
 
 2. **Instalar dependencias (back y front)**
    ```bash
