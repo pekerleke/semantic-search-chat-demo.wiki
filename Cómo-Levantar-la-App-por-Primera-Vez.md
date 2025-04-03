@@ -20,3 +20,8 @@
 4. **Iniciar la aplicación**
    ```bash
    cd .. && npm start
+
+5. **Localhost**
+Si todo salio bien ya deberias tener el chat corriendo en
+   ```bash
+   http://localhost:3000/
