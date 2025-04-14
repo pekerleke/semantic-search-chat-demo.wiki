@@ -10,8 +10,7 @@
    Se debe reemplazar `tu-api-key` por una api key valida de openAI en un archivo `.env` dentro de la carpeta `/server`
    ```bash
    OPENAI_API_KEY=tu-api-key
-   WEAVIATE_HOST=http://localhost:8080
-   CLASS_NAME=ChatEntry
+   WEAVIATE_HOST=http://localhost:8090
 
 2. **Instalar dependencias (back y front)**
    ```bash
@@ -21,13 +20,9 @@
    ```bash
    docker-compose up -d
 
-4. **Crear embeddings y cargar la base**
+4. **Levantar servidor, cliente y seed de la base de datos la primera vez**
    ```bash
-   cd server && npm run load
-
-5. **Iniciar la aplicación**
-   ```bash
-   cd .. && npm start
+   npm run start
 
 6. **Localhost**
 Si todo salio bien ya deberias tener el chat corriendo en
